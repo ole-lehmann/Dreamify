@@ -8,7 +8,7 @@
 <div align="center">
   <strong>Created by</strong>
   <br />
-  <a href="https://github.com/maxmarchione"><strong>Max Marchione</strong></a>
+  <a href="https://github.com/MinimumViablePrestige"><strong>Matt</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/ole-lehmann"><strong>Ole Lehmann</strong></a>
 </div>
