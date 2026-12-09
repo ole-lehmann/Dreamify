@@ -6,8 +6,8 @@ Bill of Materials Generator for Plasma Dream-Web
 Generates formatted BOM with pricing from Bathurst-sourced suppliers.
 All prices in CAD. Shipping estimates for Bathurst, NB.
 
-Author: Kevin Kull — KullAILabs
-Date: 19 April 2026
+Author: Ole Lehmann
+Date: 9 December 2026
 License: MIT
 """
 
@@ -17,7 +17,7 @@ BOM_CORE = [
     {
         "item": "IRFP250 N-Channel MOSFET",
         "quantity": 2,
-        "unit_price_cad": 4.25,
+        "unit_price_cad": 3.25,
         "source": "DigiKey.ca",
         "shipping": "Next-day to Bathurst",
         "notes": "ZVS Mazilli half-bridge"
